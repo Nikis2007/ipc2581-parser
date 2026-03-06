@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IPC-2581>
+  <Component refDes="R1" packageRef="R0603" part="R0603" layerRef="Top Layer" mountType="OTHER">
+    <Xform rotation="180" />
+    <Location x="212.400002" y="164.249999" />
+  </Component>
+  <Component refDes="C1" packageRef="C0603" part="C0603" layerRef="Bottom Layer" mountType="OTHER">
+    <Xform mirror="true" />
+    <Location x="239.499999" y="180.500002" />
+  </Component>
+  <LogicalNet name="VCC">
+    <PinRef componentRef="R1" pin="1" />
+    <PinRef componentRef="C1" pin="1" />
+  </LogicalNet>
+</IPC-2581>

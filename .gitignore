@@ -1,0 +1,5 @@
+/target/
+*.iml
+.idea/
+output.json
+*.log
